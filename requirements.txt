@@ -1,0 +1,9 @@
+# Versions observed in the original notebook outputs; not a complete lockfile.
+tensorflow==2.20.0
+keras==3.12.1
+keras-tuner==1.4.8
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+jupyterlab
